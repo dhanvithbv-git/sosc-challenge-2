@@ -2,12 +2,14 @@
 #1. Which tool and model did you use? Include the Hugging Face link.
 
 I used OpenCode Desktop as my AI development tool and Qwen3 1.7B (qwen3:1.7b) as the open-source AI model through Ollama.
+
 Hugging Face: https://huggingface.co/Qwen/Qwen3-1.7B
 
 #2. Which prompt helped you the most, and why? Paste the actual prompt.
 
 The prompt that helped me the most was the one I used to develop the JavaScript error-decoding functionality.
-Example prompt:
+
+prompt:
 ""Now build my project called Error Decoder.
 Create a complete, beginner-friendly web application using only HTML, CSS and JavaScript.
 Create these three files in the current project folder:
