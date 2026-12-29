@@ -1,0 +1,143 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #0b1020;
+    color: #e5e7eb;
+    min-height: 100vh;
+    padding: 60px 20px;
+}
+
+body > h1,
+body > p,
+body > textarea,
+body > label,
+body > select,
+body > button,
+body > #message {
+    display: block;
+    max-width: 750px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h1 {
+    color: #a78bfa;
+    font-size: 42px;
+    text-align: center;
+    margin-bottom: 15px;
+    letter-spacing: -1px;
+}
+
+body > p {
+    color: #9ca3af;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+textarea {
+    width: 100%;
+    min-height: 160px;
+    padding: 18px;
+    background: #151c30;
+    color: #f9fafb;
+    border: 1px solid #303b57;
+    border-radius: 12px;
+    font-size: 15px;
+    resize: vertical;
+    outline: none;
+    margin-bottom: 20px;
+}
+
+textarea:focus {
+    border-color: #8b5cf6;
+}
+
+label {
+    color: #c4b5fd;
+    margin-bottom: 10px;
+}
+
+select {
+    width: 100%;
+    padding: 13px;
+    background: #151c30;
+    color: white;
+    border: 1px solid #303b57;
+    border-radius: 10px;
+    font-size: 15px;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+button {
+    display: inline-block !important;
+    padding: 13px 25px;
+    margin-top: 5px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 9px;
+    background: #7c3aed;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #6d28d9;
+    transform: translateY(-2px);
+}
+
+#clearButton {
+    background: #303b57;
+}
+
+#clearButton:hover {
+    background: #475569;
+}
+
+#message {
+    margin-top: 30px;
+    padding: 22px;
+    background: #151c30;
+    border: 1px solid #303b57;
+    border-radius: 12px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+#message h3 {
+    color: #a78bfa;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+#message p {
+    color: #cbd5e1;
+    margin-bottom: 10px;
+}
+
+#message strong {
+    color: #a78bfa;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 35px 15px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    button {
+        margin-bottom: 10px;
+    }
+}

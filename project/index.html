@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Error Decoder</title>
+    <link rel="stylesheet" href="../style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Error Decoder</h1>
+
+    <p>Paste your programming error below:</p>
+
+    <textarea id="errorInput" placeholder="Paste your error message here..."></textarea>
+
+    <br><br>
+
+    <label for="languageSelect">Choose language:</label>
+
+    <select id="languageSelect">
+        <option value="python">Python</option>
+        <option value="c">C</option>
+        <option value="java">Java</option>
+        <option value="javascript">JavaScript</option>
+    </select>
+
+    <button id="decodeButton">Decode Error</button>
+    <button id="clearButton">Clear</button>
+
+    <div id="message"></div>
+</body>
+</html>
